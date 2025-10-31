@@ -2,34 +2,36 @@
 // // 2. creiamo una variabile con l'email esatta
 // 3. usiamo un ciclo per stampare tutte le email
 // 4.usiamo if per dire che :
-// se l'email corrisponde ad una email nell'array allora stamperemo una scritta che l0email è esatta
-// se l'email non corrisponde, stamperemo un messaggio che l'email è sbagliata
+// se l'emailUtente corrisponde ad una email nell'array allora stamperemo una scritta che l0email è esatta
+// se l'emailUtente non corrisponde, stamperemo un messaggio che l'email è sbagliata
 
-// const email =[
+// let email =[
 //     "simoneverdi@gmail.com",
 //     "marcogialli@hotmail.com",
+//     "lorenzovivenzio@hotmail.com",
 //     "antoniorossi@gmail.com",
-//     "lorenzovivenzio@hotmail.com"
+//     "andreagrigi@gmail.it",
+//     "fabiosazio@libero.com"
 // ]
-// // console.log(email)
+// let emailUtente = prompt("inserisci email");
+// let result = false ;
 
-
-//     let emailUtente = "lorenzovivenzio@hotmail.com";
-//     let result;
 // for (let i = 0; i < email.length; i++){
-//     const generalEmail = email[i]
-//     // console.log(generalEmail)
-    
-//     if (emailUtente === generalEmail){
 
-//         result = "la tua email è esatta";
-
-//     }else{
-//         result = "la tua email non è corretta";
+//     if(email[i] === emailUtente){
+//         result = true;
 //     }
 // }
-// console.log(result)
+// if (result){
+//     console.log("email corretta")
+// }else{
+//     console.log("email errata")
+// }
 
+
+
+
+// GIOCO DEI DADI
 
 
 const numPc = Math.floor(Math.random() * 6) + 1;
